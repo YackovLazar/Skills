@@ -1,0 +1,5 @@
+interface:
+  display_name: "Atlas"
+  short_description: "Map a whole application as features"
+policy:
+  allow_implicit_invocation: false

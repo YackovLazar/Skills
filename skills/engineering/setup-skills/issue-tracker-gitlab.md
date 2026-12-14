@@ -44,3 +44,12 @@ Used by `/wayfinder`. The **map** is a single issue with **child** issues as tic
 - **Frontier query**: list the map's children with `glab api projects/:id/issues/<map>/links`, keeping open issues that carry a `wayfinder:<type>` label; drop any with an open blocker: a native `blocked_by` link to an open issue (`glab api projects/:id/issues/<child-iid>/links`), or an open issue in the `Blocked by` line, or an assignee; first in map order wins.
 - **Claim**: `glab issue update <n> --assignee @me`, the session's first write.
 - **Resolve**: `glab issue note <n> --message "<answer>"`, then `glab issue close <n>`, then add a context pointer (gist + link) under the map's `## Decisions so far` heading.
+
+## Atlas operations
+
+Used by `/atlas`. Everything in **Wayfinding operations** applies, with the atlas in place of the map.
+
+- **Atlas**: a single issue labelled `wayfinder:atlas`. Its children carry `Part of #<atlas>` and a `wayfinder:<type>` label, where the type may also be `feature`.
+- **Feature**: a child of the atlas labelled `wayfinder:feature`. Charting adds `wayfinder:map`, and its own tickets carry `Part of #<feature>`.
+- **Telling parent from child**: `relates_to` links run both ways, so a feature's links include its atlas and may include other features. Only issues whose `Part of` line names the issue you are querying are its children.
+- **Features in flight**: the atlas's open `wayfinder:feature` children that have an assignee.

@@ -104,6 +104,8 @@ Ruling something out of scope is a scoping act, not a step on the route. When a 
 
 Two modes. Either way, **never resolve more than one ticket per session**, with the exception of research tickets.
 
+**If the issue you are invoked with is labelled `wayfinder:feature`**, it is one feature of an atlas: read [FEATURE.md](../atlas/FEATURE.md) before either mode. It changes what you load, where the map lives and what happens when it clears.
+
 ### Chart the map
 
 User invokes with a loose idea.

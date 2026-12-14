@@ -28,3 +28,12 @@ Used by `/wayfinder`. The **map** is a file with one **child** file per ticket.
 - **Frontier**: scan `.scratch/<effort>/issues/` for files that are open, unblocked, and unclaimed; first by number wins.
 - **Claim**: set `Status: claimed` and save before any work.
 - **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then add a context pointer (gist + link) under the `## Decisions so far` heading in `map.md`.
+
+## Atlas operations
+
+Used by `/atlas`. Everything in **Wayfinding operations** applies, with the atlas in place of the map.
+
+- **Atlas**: `.scratch/<atlas>/atlas.md`. Its children are `.scratch/<atlas>/issues/NN-<slug>.md`, where `Type:` may also be `feature`.
+- **Feature**: the child file itself, with `Type: feature`. Charting extends that file into the feature's map, so there is no separate `map.md`. Its own tickets are `.scratch/<atlas>/features/NN-<slug>/issues/NN-<slug>.md`, using the feature's number and slug for the folder.
+- **Spec and implementation tickets**: `.scratch/<atlas>-<feature-slug>/`, laid out as in **Conventions**, so they stay apart from the decision tickets.
+- **Features in flight**: children of the atlas with `Type: feature` and `Status: claimed`.

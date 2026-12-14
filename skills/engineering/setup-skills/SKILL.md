@@ -124,7 +124,7 @@ Include the `### Triage labels` sub-block, and write `docs/agents/triage-labels.
 
 When Section B ran on GitHub or GitLab, create each configured label the tracker lacks (`gh label create` / `glab label create`).
 
-When the `wayfinder` skill is installed and the tracker is GitHub or GitLab, also create any of its labels the tracker lacks, whether or not Section B ran: `wayfinder:map`, `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task`. Creating an issue with a label that does not exist can fail.
+When the `wayfinder` skill is installed and the tracker is GitHub or GitLab, also create any of its labels the tracker lacks, whether or not Section B ran: `wayfinder:map`, `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task`. If the `atlas` skill is installed too, add `wayfinder:atlas` and `wayfinder:feature`. Creating an issue with a label that does not exist can fail.
 
 Labels are visible to everyone on the tracker, even when the setup is private. In a private setup, list the missing labels and create them only once the user agrees.
 
@@ -156,7 +156,7 @@ Done when `git status --short` shows none of the files you wrote.
 
 ### 5. Done
 
-Tell the user the setup is complete. Mention they can edit `docs/agents/*.md` directly later; re-running this skill is only necessary if they want to switch issue trackers, switch between shared and private, or restart from scratch.
+Tell the user the setup is complete. Mention they can edit `docs/agents/*.md` directly later; re-running this skill is only necessary if they want to switch issue trackers, switch between shared and private, pick up a newly installed skill such as `atlas`, or restart from scratch.
 
 If the setup is private, also tell them:
 
