@@ -17,7 +17,7 @@ The feature issue **becomes** the map, so create no second issue.
 3. Chart as wayfinder does, starting from the Destination and fog already in the body. Grill to sharpen the destination rather than to find one.
 4. Extend the body in place into wayfinder's map body, keeping the Notes. Add the `wayfinder:map` label beside `wayfinder:feature`, and create the tickets as children of the feature.
 
-**No fog?** Skip the map. Leave the feature claimed, and tell the user to carry on in this session: `/to-spec` for a `ship` feature, or "prototype" through the Skill tool for a `prototype` one.
+**No fog?** Prove it first: list the implementation decisions its spec would need. When the feature body, its inherited decisions or the atlas already makes every one, skip the map: leave the feature claimed, and tell the user to carry on in this session: `/to-spec` for a `ship` feature, or "prototype" through the Skill tool for a `prototype` one. Each decision none of them makes is fog: chart it.
 
 **Too much fog?** If charting turns up well over a dozen tickets, or a destination that won't fit in two lines, the feature is too big. Stop before creating tickets, propose the split to the user, and replace this feature with the smaller ones on the atlas.
 
@@ -32,9 +32,9 @@ The same goes for an inherited decision that turns out to be wrong: raise a tick
 **`ship`**: give the user this sequence, then stop.
 
 1. In a fresh session, load this feature and the resolution of each of its closed tickets, then run `/to-spec`. The spec covers this feature alone, and refers to shared decisions by link.
-2. `/to-tickets <spec>`, in the same session. Link the spec from the feature's Notes. Keep the spec and its tickets out of the feature's children, where they would show up in the map's frontier.
+2. `/to-tickets <spec>`, in the same session. Link the spec from the feature's Notes. Keep the spec and its tickets out of the feature's children, where they would show up in the map's frontier. The last ticket lands the feature: blocked by every other one, it runs `/atlas <atlas>` once the build is merged.
 3. `/implement-spec <spec>` or `/implement` per ticket, in fresh sessions.
-4. `/atlas <atlas>` once it is merged, to land the feature.
+4. The landing ticket, in a fresh session.
 
 **`prototype`**: the map carries its own execution, so it has no spec. Put this in the feature's Notes when charting:
 

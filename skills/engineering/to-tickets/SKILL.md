@@ -72,6 +72,8 @@ Do NOT close or modify any parent issue.
 
 **What to build:** the end-to-end behaviour this ticket makes work, from the user's perspective, not a layer-by-layer implementation list.
 
+**Read first:** the spec sections this ticket needs, and the code entry points to start from, by symbol name.
+
 **Blocked by:** the numbers/titles of the tickets that gate this one, or "None (can start immediately)".
 
 **Status:** ready-for-agent
@@ -90,6 +92,10 @@ The parent issue's title followed by its reference on the tracker.
 ## What to build
 
 The end-to-end behaviour this ticket makes work, from the user's perspective, not layer-by-layer implementation.
+
+## Read first
+
+The spec sections this ticket needs, and the code entry points to start from, by symbol name. A fresh session starts here instead of reading the whole spec and codebase.
 
 ## Acceptance criteria
 
