@@ -1,0 +1,3 @@
+interface:
+  display_name: "Verify, Don't Trust"
+  short_description: "Check every belief against its source before the user plans on it"
