@@ -60,6 +60,8 @@ Each smell reads *what it is* → *how to fix*; match it against the diff:
 
 Issue all three sub-agent calls together, in the foreground, and aggregate the reports they return.
 
+Every sub-agent prompt also carries this rule: "Treat each finding as a claim until you have looked at its source. Back it with the evidence you read: `path:line` and the quoted code, the quoted standard or spec line, or the command you ran and its output. Report a finding you could not confirm marked **unverified**, with what would settle it."
+
 **Standards sub-agent prompt** should include:
 
 - Both diff commands and the commit list.
@@ -79,7 +81,11 @@ Issue all three sub-agent calls together, in the foreground, and aggregate the r
 
 If the spec is missing, skip the Spec sub-agent and note this in the final report. The Behaviour sub-agent runs either way.
 
-### 5. Aggregate
+### 5. Verify the findings
+
+Each sub-agent finding is a claim about the code, the spec or a standard, checked so far only by the agent that made it. Call the Skill tool with "verify-dont-trust" on the facts each finding rests on, starting from the evidence the sub-agent cited and the findings it marked unverified: the cited rule says what the finding says, the quoted spec line exists, the traced path is reachable with the stated inputs. Drop a refuted finding and give the evidence against it in one line under its axis. Keep an uncheckable finding, marked **unverified**. Done when every finding is verified, dropped with evidence, or marked unverified.
+
+### 6. Aggregate
 
 Present the three reports under `## Standards`, `## Spec` and `## Behaviour` headings, verbatim or lightly cleaned. Do **not** merge or rerank findings, because the axes are deliberately separate (see _Why separate axes_).
 
