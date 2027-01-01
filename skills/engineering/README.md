@@ -17,6 +17,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[implement-spec](./implement-spec/SKILL.md)**: Implement a whole spec on one integration branch. Works the tickets as a task graph, running implementer subagents across the ready frontier for maximum concurrency, then closes out with `/code-review`.
 - **[wayfinder](./wayfinder/SKILL.md)**: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on the issue tracker, resolved one at a time until the way to the destination is clear.
 - **[atlas](./atlas/SKILL.md)**: Plan a whole application, or a feature too big for one wayfinder map, as a map of features. Each feature gets its own wayfinder map, spec and build, one version of the application at a time.
+- **[criticize](./criticize/SKILL.md)**: Red-team a plan. One adversarial subagent per idea hunts for where it breaks something, breaks a pattern, or loses to a better way, then the findings are verified before you see them.
 - **[retro](./retro/SKILL.md)**: Suggest improvements to the coding agent's environment (navigation, automated checks, coding standards, steering files, tooling) after a session, most severe first.
 
 ## Model-invoked

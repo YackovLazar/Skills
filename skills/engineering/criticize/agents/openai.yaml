@@ -1,0 +1,5 @@
+interface:
+  display_name: "Criticize"
+  short_description: "Red-team every idea in a plan"
+policy:
+  allow_implicit_invocation: false
